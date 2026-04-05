@@ -1,0 +1,55 @@
+body {
+	font-family: Times New Roman, serif;
+	font-size: 14pt;
+	line-height: 1.25em; 
+	color: #CBC9CF;
+	background: gray url('http://www.medill.us/13SP-Unclass/workshops/css-style2/postwork/skyline.png') repeat-x bottom;
+}
+
+h1, h2, h3 {
+	font-family: sans-serif;
+}
+
+h1 {
+	letter-spacing: -2px;
+	color: orange;
+	font-weight: normal;
+}
+
+img {
+	height: 150px;
+	width: 180px;
+}
+
+a {
+	color: yellow;
+	font-weight: bold;
+}
+
+h2 {
+	color: red;
+	font-weight: normal;
+}
+
+.blue {
+	color: blue;
+}
+
+ul {
+	font-size: 12pt;
+	background-color: yellow;
+}
+
+#subhead {
+	font-family: sans-serif;
+}
+
+#attrib {
+	font-size: 10pt;
+}
+
+#footer {
+	font-size: 10pt;
+	font-weight: bold;
+	font-family: sans-serif;
+}

@@ -1,0 +1,78 @@
+body {
+	font-family: 'Alegreya', serif;
+	font-size: 14pt;
+	font-style: normal;
+	color: #413860;
+	line-height: 1.4em;
+	background-color: #C8C8C8;
+	background-image: url('skyline.png');
+	background-repeat: repeat-x;
+	background-position: left bottom;
+}
+h1 {
+	font-family: 'IM Fell DW Pica SC', serif;
+	letter-spacing: 2px;
+	color: #4f0033;
+	font-weight: bold;
+	font-size: 72pt;
+	line-height: .1em;
+}
+
+h4 {
+	font-family: 'Alegreya', serif;
+	font-size: 30pt;
+	font-weight: normal;
+	font-style: italic;
+	line-height: 0em;
+	}
+a {
+	color: #e69036;
+}
+
+#intro {
+	font-size: 18pt;
+	line-height: 2em;
+	font-weight: bold;
+	}
+
+/*ul { 
+	background-color: #e69036;
+	}*/
+
+ul li {
+	font-size: 14pt;
+}
+ul li strong {
+	color: #973684;
+}
+
+blockquote {
+		font-size: 14pt;
+}
+
+blockquote em {
+	font-size: 12pt;
+	color: #973684;
+}
+.explainer {
+	font-family: 'IM Fell DW Pica SC', serif;
+	font-size: 24pt;
+	font-weight: 900;
+	font-style: italic;
+	color: #fd5362;
+}
+
+span {
+	font-size: 14pt;
+	}
+	
+h5 {
+	font-family: 'IM Fell DW Pica SC', serif;
+	font-size: 8pt;
+	font-style: italic;
+	}
+			
+			
+
+
+

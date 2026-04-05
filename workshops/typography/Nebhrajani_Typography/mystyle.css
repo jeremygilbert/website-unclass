@@ -1,0 +1,62 @@
+	
+
+body {
+		font-size: 18pt; 
+		color:gray;
+		background-color: #C8C8C8;
+		background-image: url('skyline.png');
+		background-repeat: repeat-x;
+		background-position: left bottom;
+		font-family: "font-family:'Bubblegum+Sans'; sans-serif;"}
+
+
+h1 {
+	color:orange;
+	letter-spacing: 2px;
+	font-weight: normal;
+	font-style: italic;
+	font-size: 50px ;}
+a {color: #e69036;}
+
+#intro {
+	font-size: 18pt;
+	line-height: 2em;
+	font-weight: bold;}
+
+h2 {
+	font-family: 'Londrina Shadow', 'cursive';
+	font-size: 30px;}
+
+h3 {
+	font-family: 'Londrina Shadow', 'cursive';
+	font-size: 30px;}
+	
+h4 {color: #FFFFFF}
+
+p {
+	font-size: 20px;
+	line-height:100%;}
+
+
+li {
+	line-height:150%}
+
+a { 
+	color: yellow;
+	font-weight: bold;}
+
+ul li { 
+		font-size:14pt;
+		background-color: #e69036;
+	}
+
+ul li strong {
+				color: blue;}
+
+blockquote em {
+				font-size: 15pt; color: #ccc;}
+
+h2.explainer {
+			font-size: 24pt;
+			color: red;
+}

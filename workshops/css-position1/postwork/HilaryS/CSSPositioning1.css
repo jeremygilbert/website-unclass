@@ -1,0 +1,94 @@
+body {
+	color:#ccc;
+	font-family: serif;
+	font-size: 16pt;
+	line-height: 1.25em;
+	background: #999 url('http://www.medill.us/13SP-Unclass/workshops/css-style2/postwork/skyline.png') repeat-x bottom;
+	margin-bottom: 150px;
+	overflow: scroll;
+	}
+
+h1, h2, h3, h4, footer {
+	font-family: sans-serif;
+	}
+	
+h1 {
+	color:purple;
+	font-weight:300;
+	}
+
+h2 {
+	color:#990000;
+	font-weight: 300;
+	}
+
+.allcontent {
+	background: #666666;
+	border: 1px solid;
+	border-color: #fff;
+}
+
+.Intro {
+	width:300px;
+	margin: 40px 20px 20px 20px;
+	float: left;
+}
+
+img {
+	width: 250px;
+	height: 200px;
+}
+
+
+.Premise {
+	width: 300px;
+	margin: 60px 20px 20px 20px;
+	float: left;
+}
+
+.char {
+	font-family: 'Century Gothic', sans serif;
+	font-weight: 300;
+	margin: 40px 20px 20px 20px;
+	width: 300px;
+	background-color: #624E5B;
+	padding-right: 20px;
+	padding-left: 20px;
+	padding-top: 15px;
+	padding-bottom: 50px;
+	float: left;
+}
+
+ul {
+	font-size: 12pt;
+}
+
+.critic {
+	margin-top: 20px;
+	margin-right:20px; 
+	margin-bottom: 20px;
+	margin-left: 20px;
+	padding-top: 20px;
+	padding-bottom: 20px;
+	clear:both;
+}
+
+a {color:#ff9966;
+	}
+
+a:hover{color:green;
+	}
+
+footer {
+	margin-top: 30px;
+	font-size: 14pt;
+	font-weight: 200;
+	text-align: center;
+	clear:both;
+}
+
+
+
+ 
+ 
+ 

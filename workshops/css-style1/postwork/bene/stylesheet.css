@@ -1,0 +1,44 @@
+body  {
+	color: #606060;
+	font-family: Times;
+	size: 1em;
+}
+
+h1  {
+	color: orange;
+	font-size: 2.5em;
+	font-style: italic;
+	font-weight: normal;
+}
+
+h2  {
+	color: red;
+	size: 1.5em;
+	font-weight: normal;
+}
+
+h3  {
+	font-weight:bold;
+}
+
+h4  {
+	font-weight: bold;
+	font-size: 1.3em;
+}
+
+li  {
+	size: .7em;
+}
+
+a  {
+	color: yellow;
+	font-decoration: underline;
+}
+
+ul li strong  {
+	color: blue;
+}
+
+em  {
+	color: #989898;
+}

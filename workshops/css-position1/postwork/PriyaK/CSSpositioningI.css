@@ -1,0 +1,85 @@
+body{
+		font-family: 'Georgia', serif;
+		font-size: 12pt;
+		color: lightgray;
+		line-height: 1.5em;
+		background-color: #999999;
+		background-image: url(http://www.medill.us/13SP-Unclass/workshops/css-style2/postwork/skyline.png);
+		background-position: bottom;
+		background-repeat: repeat-x;
+	}
+#all {
+	background: gray;
+	margin: -10pt -10pt;
+	padding: 40pt;
+	border: 1px solid lightgray;	
+}
+
+.darkwing, .premise {
+	float: left;
+	height: 500pt;
+	width: 225pt;
+	margin-right: 20px
+}
+
+.characters {
+	float: left;
+	height: 400pt;
+	width: 225pt;
+	background-color: #663366;
+	margin-right: -40px;
+	padding: 10pt
+}
+
+.critics {
+width: 750pt;
+margin: 40pt 0pt -10pt 0pt;
+clear: both
+}
+
+footer {
+text-align: center
+}
+
+img {
+height: 150px;
+width: 180px
+}
+
+h1, h2, h3, footer {font-family: 'Scada', sans-serif;
+font-weight: normal
+}
+
+h1 {font-family: 'Helvetica Neue', sans-serif;
+color:purple;
+letter-spacing:1px;
+}
+
+h2 {
+color: #990033
+}
+
+h3 {
+color: lightgrey;
+}
+
+a {
+color: yellow;
+font-weight: bold
+}
+
+a:hover {
+color: turquoise;
+font-weight: bold
+}
+
+a:visited {
+color: purple;
+font-weight: bold
+}
+
+ul 
+{font-size: 12pt;
+}
+ul li strong {color: blue}
+

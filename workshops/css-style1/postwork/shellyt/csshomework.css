@@ -1,0 +1,37 @@
+body {
+	color: gray;
+	font-size: 1.2em;
+}
+
+h1 {
+		color: orange;
+		font-style: italic;
+		font-size: 3em;
+		font-weight: normal;
+}
+
+h2 {
+	color: red;
+	font-weight: normal;
+}
+
+h4 {
+	font-weight: bold;
+	font-size: 1.5em;
+}
+	
+a {
+	color: yellow;
+}
+
+ul {
+	font-size: .9em;
+	}
+	
+ul li strong {
+	color: blue;
+}
+
+em {
+	color: lightgray;
+	}

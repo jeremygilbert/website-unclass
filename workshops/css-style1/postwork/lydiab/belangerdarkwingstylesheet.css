@@ -1,0 +1,43 @@
+/* CSS Document */
+
+body {
+	font-size: 18pt;
+	color: gray;
+}
+img {
+	width:250px;
+	height:185px;
+}
+h1 {
+	color: orange;
+	font-weight: normal;
+	font-style: italic;
+}
+a {
+	color: yellow;
+	text-decoration: underline;
+	font-weight: bold;
+}
+span {
+	color: red;
+	font-weight: normal;
+}
+ul {
+	font-size: 14pt;
+	color: gray;
+}	
+li {
+	font-size: 14pt;
+	color: gray;
+}
+li strong {
+	color: blue;
+	font-size: 14pt;
+}
+blockquote em {
+	font-size: 18pt;
+}
+footer {
+	font-size: 14pt;
+}
+

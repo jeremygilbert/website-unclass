@@ -1,0 +1,66 @@
+body {
+	background-color: grey;
+	background-image: url('http://www.medill.us/13SP-Unclass/workshops/css-style2/postwork/skyline.png');
+	background-position: bottom;
+	background-repeat: repeat-x;
+}
+
+h1 {
+	color: orange;
+	font-style: italic;
+	font-family: sans-serif;
+}
+
+h3 {
+	color: #e0e0e0;
+	font-family: sans-serif;
+}
+
+h2 {
+	color: red;
+	font-family: sans-serif;
+}
+
+p {
+	color: #e0e0e0;
+	font-size: 14pt;
+	font-family: serif;
+	line-height: 30px;
+}
+
+
+ul {
+	color: #b8b8b8;
+	font-size: 12pt;
+	font-family: serif;
+	background-color: yellow;
+	line-height: 25px;
+}
+
+
+blockquote {
+	color: #e0e0e0;
+	font-size: 14pt;
+	font-family: serif;
+	line-height: 30px;
+}
+
+footer {
+	color: #e0e0e0;
+	font-size: 12pt;
+	font-weight: bold;
+	font-family: sans-serif;
+}
+
+.yellow {
+	color: #fff000;
+}
+
+.blue {
+	color: blue;
+}
+
+.light {
+	color: #e0e0e0;
+}
+

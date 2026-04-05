@@ -1,0 +1,111 @@
+body {
+	font-family: 'Times News Roman',Times,serif;
+	font-size: 100%;
+	line-height: 1.5em;
+	color: lightgray;
+	background: #999 url('skyline.png') repeat-x bottom center;
+}
+
+header {
+	border-bottom: 1px solid white;
+	overflow: auto;
+	padding-top: 2em;
+}
+
+hgroup, .container, footer {
+	margin: 1.5em auto;
+	overflow: auto;
+}
+
+
+h1, h2, h3, h4, h5, h6, .explainer {
+   font-family: Helvetica, Arial, sans-serif; 
+}
+
+h1 {
+	color: #893283;
+	font-weight: normal;
+	font-size: 2.85em;
+}
+
+a {
+	color: salmon;
+	font-weight: bold;
+}
+
+a:hover {
+	color: red;
+}
+
+a:visited {
+	color:black;
+}
+
+article {
+	overflow: auto;
+	background: gray;
+	border-bottom: 1px solid white;
+}
+
+article section {
+	margin: 0 1.5em 0 0;
+	float:left;
+}
+
+article section.explainer {
+	margin-right: 0;
+	background: rgba(81,16,46,.25);
+}
+
+article img {
+	float: left;
+	margin: 0 1.5em 0.5em 0;
+}
+
+ul {
+	padding: 0.625em; 
+}
+
+ul li {
+	font-size: 0.85em;
+}
+
+ul li strong {
+	color: salmon;
+}
+
+blockquote em {
+	font-size: 0.75em;
+}
+
+aside {
+	clear: both;
+	margin: 3.75em 0 0 0;
+	padding-top: 3.75em; 
+	border-top: 1px white dotted;
+}
+
+h2 {
+	font-size: 1.5em;
+	font-weight: normal;
+	color: #a62a42;
+}
+
+footer {
+	margin: 1.875em auto 7.5em auto;
+	text-align: center;
+}
+
+footer h5 {
+	font-weight: normal;
+	font-size: 1.0125em;
+}
+
+@media all and (max-width: 768px) {
+	body {
+		background-color: salmon;
+	}
+	article {
+		background: white;
+	}
+}

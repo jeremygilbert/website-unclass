@@ -1,0 +1,84 @@
+body {
+	font-family: Georgia;
+	color: lightgray;
+	font-size: 1.15em;
+	line-height: 1.5em;
+	background-color: #989898;
+	display: inline block;
+	}
+
+a {
+	color: orange;
+	font-weight: bold;
+	}
+	
+	
+h1, h2, h3, h4 {
+	font-family: 'Arial', sans-serif;
+	color: maroon;
+	font-weight: normal;
+	}
+	
+h1 {
+	color: purple;
+	font-weight: normal;
+	font-size: 1.85em;
+	}
+
+h2 {
+	font-size: 1.25em;
+	}
+
+h3, h4 {
+	font-weight: bold;
+	color: lightgray;
+	padding-left: 20px;
+	}
+
+.character {
+	color: orange;
+	}
+	
+.source {
+	color: lightgray;
+	font-size: .85em;
+	}
+	
+div.container {
+	border:1px solid white;
+	background-color:#606060;
+	margin: 40px 0px 0px 0px;
+	width:1200px
+	}
+	
+div.left, div.middle, div.right {
+	width:350px;
+	float:left;
+	padding:50px 25px 0px 25px;
+	position:relative;
+	}
+	
+div.main {
+	width:1200px;
+	margin:auto;
+	border-bottom:1px solid lightgray;
+	overflow:auto;
+	}
+
+div.source {
+	padding:40px 0 140px 0;
+	text-align:center;
+	width:1200px
+}
+
+div.purplebox {
+	background-color: #5a3764;
+	padding: 20px 20px 20px 20px;
+	}
+
+div.source {
+	border:1px solid white;
+	background-image: url(http://www.medill.us/13SP-Unclass/workshops/css-style2/postwork/skyline.png);
+	background-position: bottom;
+	background-repeat: repeat-x;
+	}

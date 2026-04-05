@@ -1,0 +1,69 @@
+body {
+	font-family: Georgia;
+	color: lightgray;
+	font-size: 1.15em;
+	line-height: 1.5em;
+	background-color: #989898;
+	background-image: url(http://www.medill.us/13SP-Unclass/workshops/css-style2/postwork/skyline.png);
+	background-position: bottom;
+	background-repeat: repeat-x;
+	}
+
+a {
+	color: yellow;
+	font-weight: bold;
+	}
+
+a:visited {
+	color: purple;
+	font-weight: bold;
+	}
+
+a:hover {
+	color: green;
+	font-weight: bold;
+	}
+
+a:active {
+	color: brown;
+	}	
+	
+h1, h2, h3, h4 {
+	font-family: 'Arial', sans-serif;
+	font-weight: normal;
+	}
+	
+h1 {
+	color: orange;
+	font-style: italic;
+	font-size: 1.85em;
+	letter-spacing: -2px;
+	}
+
+h2 {
+	color: red;
+	font-size: 1.25em;
+	}
+
+h3, h4 {
+	font-weight: bold;
+	}
+
+ul {
+	font-size: .8em;
+	line-height: 2em;
+	background-color: yellow;
+	}
+
+footer {
+	font-family: 'Arial';
+	}	
+
+.character {
+	color: blue;
+	}
+	
+#source {
+	color: lightgray;
+	font-size: .85em;
+	}

@@ -1,0 +1,82 @@
+/*can have more than one background image, but can only be nested in one tag*/
+
+
+body {
+	font-size: 14pt;
+	color: #cccccc;
+	line-height: 28px;
+	background: lightgray url('http://www.medill.us/13SP-Unclass/workshops/css-style2/postwork/skyline.png') bottom left repeat-x;
+	line-height: 80 px;
+}
+
+.container {
+	width: 100%;
+	margin: -10pt, -10pt;
+	background: gray;
+	border: 1pt solid white;
+	}
+	
+img {
+	width: 250pt;
+	height: auto;
+	}
+	
+#intro, #premise {
+	width: 250pt;
+	height: 400pt;
+	margin: 5pt;
+	float: left;
+	margin: -10pt, 10pt, 10pt, 10pt;
+	padding: 20pt;
+	}
+	
+#characters {
+	width: 250pt;
+	height: 500pt;
+	float: left;
+	background: purple;
+	opacity: .3;
+	margin: 10pt, -50pt, 10pt, 10pt;
+	padding: 10pt;
+	}
+	
+#critics {
+	width: 100%;
+	height: 100pt;
+	margin-top: -100pt;
+	clear: both;
+	}
+
+h1, h2, h3, h4 {
+	font-family: Helvetica, sans-serif;
+	}
+
+h1 {
+	color: purple;
+	font-weight: normal;
+}
+
+h2{
+	font-size: 24pt;
+	font-weight: normal;
+	color: red;
+}
+a {
+	color: yellow;
+	font-weight: bold;
+}
+
+ul li {
+	font-size: 12pt;
+	font-family: Helvetica, sans-serif;
+}
+
+ul li strong {
+	color: blue;
+}
+
+blockquote em {
+	font-size: 14pt;
+	color: #ccc;
+}
+

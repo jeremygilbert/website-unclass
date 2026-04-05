@@ -1,0 +1,65 @@
+body  {
+	font-size:18pt;
+	line-height: 1.5em;
+	background: #999999 url('skyline.png') bottom repeat-x;	
+	color: #cccccc;
+}
+h1, h2, h3, h4 {
+	font-family: 'Bangers', sans-serif;
+	text-shadow: 2px 2px 4px black;
+	font-size: 30pt;
+}
+p, li, blockquote, h5 {
+	font-family: 'Arvo', Times, serif;
+}
+h1  {
+	letter-spacing:-1px;
+	color: orange;
+	font-size: 4em;
+	font-weight: normal;
+}
+h2  {
+	color: red;
+	font-weight: normal;
+}
+h3  {
+	font-weight:normal;
+}
+h4  {
+	font-weight: normal;
+	line-height: .2em;
+}
+h5 {
+	font-size: 14px;
+}
+a  {
+	color: yellow;
+	font-weight: normal;
+}
+a:hover {
+	color:blue;
+}
+a:active {
+	color: blue;
+}
+a:visited {
+	color: red;
+}
+ul {
+	background:yellow;
+}
+ul li  {
+	font-size: .7em;
+	line-height: 1.35em;
+}
+ul li strong  {
+	color: blue;
+}
+blockquote em  {
+	font-size: 14pt;
+	color: #ccc;
+}
+h2.explainer {
+	font-weight: normal;
+	color:red;
+}

@@ -1,0 +1,75 @@
+body {
+	color: #ccc;
+	overflow: auto;
+	line-height: 1.5em;
+	background: #999 url(skyline.png) repeat-x bottom center;
+}
+header {
+	border-bottom: 1px solid white; 
+	width: 100;
+	float: middle;
+}
+h1, h2, h3, h4, h5 {
+	font-family: 'Helvetica Neue', Helvetica, Verdana, sans-serif;
+}
+h1 {
+	color: purple;
+	letter-spacing: -.05em;
+	font-weight: normal;
+}
+a:link {
+	color: orange;
+	text-decoration: underline;
+	font-weight: bold;
+}
+a:hover {
+	color: orange;
+}
+a:visited {
+	color: black;
+}
+h2 {
+	color: red;
+	font-weight: 200;
+}
+ul {
+	background-color: rgba(51,0,51,.25);
+}
+ul li {
+	font-size: 12pt;
+	font-family: Arial, Verdana, sans-serif;
+}
+span {
+	color: orange;
+	font-family: Arial, Verdana, sans-serif;
+}
+#name {
+	font-style: italic;
+	color: #ccc;
+	font-size: 14pt;
+}
+#wrapper {
+	background-color: #787878;
+	height: 800px;
+	padding: 40px;
+}
+div.intro, div.premise, div.characters {
+	height: 500px;
+	width: 30%;
+	float: left;
+	position: relative;
+}
+div.premise {
+	margin-left: 30px;
+	margin-right: 30px;
+}
+aside {
+	border top: 1px solid white;
+	height: 400px;
+	margin-top: 100px;
+	clear: both;
+	float: left;
+}
+footer {
+	text-align: center;
+}

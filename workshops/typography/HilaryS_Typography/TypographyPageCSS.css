@@ -1,0 +1,43 @@
+body {
+	color:#ccc;
+	font-family: Neuton,serif;
+	font-size: 16pt;
+	font-weight: 200;
+	line-height: 1.5em;
+	background: #999 url('http://www.medill.us/13SP-Unclass/workshops/css-style2/postwork/skyline.png') repeat-x bottom;
+	}
+
+h1 {
+	font-family: 'Playfair Display', serif;
+	font-size: 48pt;
+	line-height: 30%;
+	margin-top: 30px;
+	margin-right:10px;
+}
+
+h2 {
+	font-family:'Playfair Display', serif;
+	font-weight: 400;
+	font-size: 24pt;
+}
+
+h3 {
+	font-family: 'Playfair Display', serif;
+	font-weight: 400;
+	font-style: bold;
+	font-size: 20pt;
+	
+}
+
+
+h4 {
+	font-family:'Neuton', serif;
+	font-weight: 300;
+	line-height: 0%;
+	color:#000066;
+}
+
+a {
+	color:#000066;
+	font-style: bold;
+}

@@ -1,0 +1,32 @@
+body {
+	color: gray;
+	font-size: 1.1em;
+	}
+
+a {
+	color: yellow;
+	}
+	
+h1 {
+	color: orange;
+	font-weight: normal;
+	font-style: italic;
+	}
+
+h2 {
+	color: red;
+	font-weight: normal;
+	}
+
+ul {
+	font-size: .8em;
+	}
+
+.character {
+	color: blue;
+	}
+	
+#source {
+	color: lightgray;
+	font-size: .85em;
+	}

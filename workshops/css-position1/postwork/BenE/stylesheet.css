@@ -1,0 +1,111 @@
+body  {
+	background: #999999 url('skyline.png') bottom repeat-x;	
+	color: #cccccc;
+}
+.container {
+	background: #808080;
+	margin: -10px -20px;
+	width: 100%;
+	padding: 40px;
+	border: 1px solid #cccccc;
+	overflow: auto;
+}
+.boxes {
+	border-bottom: 1px dotted #ccc;
+	height:460px;
+	width: 980px;
+	overflow:hidden;
+}
+.left, .center {
+	float: left;
+	margin: 0px 16px 20px 0px;
+	height: 450px;
+}
+.left {
+	width: 320px;
+}
+.center {
+	width: 320px;
+}
+.right {
+	width: 280px;
+	height:450px;
+	float: right;
+	background: #535353;
+	padding: 5px;
+	margin-right: 0px;
+}
+.clear {
+	clear: both;
+	width: 980px;
+}
+.footer {
+	margin: 40px auto 120px auto;
+	text-align: center;
+}
+h1  {
+	font-family: 'Peralta', serif;
+	text-shadow: 2px 2px 4px black;
+	letter-spacing:1px;
+	color: #f89ff1;
+	font-size:80px;
+	font-weight: normal;
+	margin:10px auto 0px 20px;
+}
+p, li, blockquote, h5 {
+	font-family: 'Quicksand', Times, serif;
+	font-size: 16px;
+	line-height: 20px;
+}
+h2, h3,h4 {
+	font-family: 'Quicksand', sans-serif;
+	font-size: 30px;
+}
+h2, h3 {
+	text-shadow: 1px 1px 2px black;
+}
+h2.explainer {
+	font-weight: bold;
+	color: #b72748;
+}
+h3  {
+	font-weight:bold;
+}
+h4  {
+	margin:5px 0px 40px 20px;
+	font-weight: normal;
+}
+h5 {
+	font-size: 14px;
+}
+#sideheading {
+	margin-left:20px;
+}
+img {
+	border: 1px solid #ccc;
+	margin: auto 20px 10px 20px;
+	box-shadow: 2px 2px 4px black;
+}
+a  {
+	color: #fe9c60;
+}
+a:hover {
+	color:blue;
+}
+a:active {
+	color: blue;
+}
+a:visited {
+	color: red;
+}
+ul li  {
+	font-size: 14px;
+	line-height: 17px;
+	margin:auto 10px auto -15px;
+}
+ul li strong  {
+	color: #fe9c60;
+}
+blockquote em  {
+	font-size: 12px;
+}

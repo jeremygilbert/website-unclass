@@ -1,0 +1,121 @@
+body {
+	font-family: Georgia,'Times News Roman',Times,serif;
+	font-size: 12pt;
+	line-height: 1.5em;
+	color: #ccc;
+	background: #999 url('skyline.png') repeat-x bottom center;
+}
+
+h1 {
+	color: purple;
+	font-weight: normal;
+	font-style: italic;
+	letter-spacing: -.05em;
+}
+
+h2  {
+	color: maroon;
+	font-size: 1.5em;
+	}
+
+
+h3  {
+	font-weight: bold;
+	font-size: 1em;
+	}
+
+
+h4  {
+	font-weight: normal;
+	font-size: 1em;
+	margin: 5pt 0pt 40pt 20pt;
+	}
+
+h5 {
+	line-height: 1.5em;
+	font-size: 1em;
+	}
+h1,h2,h3,h4,h5,h6 {
+	font-family: Sans-serif;
+	font-weight: lighter;
+}
+
+.top {
+	background: B8B0B3;
+	height: 170px;
+	width: 1500px;
+	border: 20px white;
+	padding-top:20px;
+
+	}
+a {
+	color: yellow;
+	font-weight: bold;
+}
+a:hover {
+	color: orange;
+}
+a:visited {
+	color:black;
+}
+ul {
+	
+}
+ul li {
+	font-size: .85em;
+	font-family: Arial, sans-serif;
+	margin-left: -20pt;
+}
+a, ul li strong {
+	color: salmon;
+	font-weight: bold;
+	}
+blockquote em {
+	font-size: 12pt;
+	color: #ccc;
+}
+h2.explainer {
+	font-size: 24pt;
+	font-weight: normal;
+	color: red;
+}
+
+.container{
+	display: inline-block;
+	padding: 60px 0px 100px 35px;
+	vertical-align: top;
+	border-bottom: 1px dotted white;
+	
+
+	}
+.intro, .premise {
+	float: left;
+	height: 500pt;
+	width: 230pt;
+	margin: 0pt 15pt 20pt 0pt;
+}
+
+
+.characters {
+	float: left;
+	width: 250pt;
+	height: 500pt;
+	padding: 0pt 20pt 10pt 20pt;
+	background: #786177;
+	}
+.critics {
+	
+	border-top: 1px dashed white;
+	clear: both;
+	width: 800pt;
+	margin: 50pt 0pt -30pt 0pt;
+	}
+#footer {
+	height: 200px;
+	width: 900px;
+	background-image: url('http://www.medill.us/13SP-Unclass/workshops/css-style2/postwork/skyline.png');
+	background-position: bottom;
+	background-repeat: repeat-x;	
+	background-color: #b0b0b0;
+	text-align: center;
+}

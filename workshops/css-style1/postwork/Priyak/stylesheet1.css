@@ -1,0 +1,10 @@
+h1 {font-family: Georgia;
+font-style:italic;
+color:orange}
+h2 {color: grey}
+p {color:grey}
+a {color: yellow}
+section1 h2 {color: red}
+section2 h2 {color:red}
+ul {color: grey}
+ul li strong {color: blue}

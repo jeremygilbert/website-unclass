@@ -1,0 +1,48 @@
+h1 {
+	color: orange;
+	font-style: italic;
+}
+
+h3 {
+	color: #808080;
+}
+
+h2 {
+	color: red;
+}
+
+p {
+	color: #808080;
+	font-size: 14pt;
+}
+
+
+ul {
+	color: #808080;
+	font-size: 12pt;
+}
+
+
+blockquote {
+	color: #808080;
+	font-size: 14pt;
+}
+
+footer {
+	color: #808080;
+	font-size: 12pt;
+	font-weight: bold;
+}
+
+.yellow {
+	color: #fff000;
+}
+
+.blue {
+	color: blue;
+}
+
+.light {
+	color: #909090;
+}
+

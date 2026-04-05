@@ -1,0 +1,112 @@
+body {
+	color: lightgray;
+	background: #999999 url('http://www.medill.us/13SP-Unclass/workshops/css-position1/postwork/skyline.png') repeat-x bottom;
+	font-family: Georgia;
+	line-height: 1.25em;
+	margin: 0;
+	padding: 0;
+}
+
+div.heading {
+	line-height: 0.5em;
+	width: 700px;
+	margin: 40px auto;
+}
+h1 {
+	color: #893283;
+	font-family: "Helvetica";
+	font-size: 2.5em;
+	font-weight: normal;
+}
+
+p.intro {
+	font-family: "Helvetica";
+	font-weight: bold;
+}
+
+div.container {
+	background: #808080;
+	border: 1px solid lightgray;
+	border-left: none;
+	border-right: none;
+	width: 100%;
+	overflow: visible;
+}
+
+div.columns {
+	width: 700px;
+	margin: 40px auto;
+	overflow: visible;
+}
+
+div.first, div.second, div.sidebar {
+	width: 200px;
+	float: left;
+	margin-right: 30px;
+}
+
+#duck {
+	height: 150px;
+	width: 180px;
+}
+
+a {
+	color: #fe9566;
+	font-weight: bold;
+}
+
+h2 {
+	color: #a62a42;
+	font-family: "Helvetica";
+	font-weight: normal;
+}
+
+div.sidebar {
+	font-family: "Helvetica";
+	background: rgba(166,42,66,0.3);
+	overflow: visible;
+	margin-left: -10px;
+	margin-right: 0px;
+	padding: 0px 30px 100px 20px;
+}
+
+.orange {
+	color: #fe9566;
+	font-weight: bold;
+}
+
+ul {
+	font-size: 12px;
+	margin-left: -2em;
+}
+
+div.line {
+	width: 700px;
+	margin: 40px auto;
+	clear: both;
+	border: 1px dotted lightgray;
+}
+
+div.third {
+	clear: both;
+	width: 700px;
+	margin: 0px auto 40px auto;
+}
+
+h3 {
+	font-family: "Helvetica";
+}
+
+#attrib {
+	font-size: 12px;
+	opacity: 0.5;
+}
+
+#footer {
+	font-family: "Helvetica";
+	font-size: 1em;
+	font-weight: normal;
+	text-align: center;
+	margin-top: 40px;
+	margin-bottom: 150px;
+}

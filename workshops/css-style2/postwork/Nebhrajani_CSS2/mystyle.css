@@ -1,0 +1,66 @@
+
+body {
+		font-size: 18pt; 
+		color:gray;
+		background-color: #C8C8C8;
+		background-image: url('skyline.png');
+		background-repeat: repeat-x;
+		background-position: left bottom;
+		font-family: "font-family:'Bubblegum+Sans'; sans-serif;"}
+
+a {
+	color: yellow;
+	font-weight: bold;
+	}
+
+a:visited {
+	color: purple;
+	font-weight: bold;
+	}
+
+a:hover {
+	color: green;
+	font-weight: bold;
+	}
+
+a:active {
+	color: blue;
+	}	
+	
+h1, h2, h3, h4 {
+	font-family: 'Arial', sans-serif;
+	font-weight: normal;
+	}
+	
+h1 {
+	color: orange;
+	font-style: italic;
+	font-size: 50px;
+	letter-spacing: -4px;
+	}
+
+h2 {
+	color: red;
+	font-size: 30px;
+	}
+
+h3, h4 {
+	font-weight: bold;
+	}
+
+ul {
+	font-size: 30px;
+	line-height: 2em;
+	background-color: yellow;
+	}
+
+.character {
+	color: blue;
+	}
+	
+#source {
+	color: gray;}
+
+footer {
+	font-family: 'Arial';
+	}	

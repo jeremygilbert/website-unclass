@@ -1,0 +1,192 @@
+/*
+Make widths to percentages (divide by 1024) ignnore borders
+Types to be in em
+http://www.medill.us/13SP-Unclass/workshops/responsive-I/Workshop-CSS-Responsive-I.html
+% for margin and padding
+target/original
+*/
+
+body {
+	font-family: Georgia,'Times News Roman',Times,serif;
+	font-size: .875em;
+	line-height: 1.5em;
+	color: #ccc;
+	background: #999 url('skyline.png') repeat-x bottom center;
+	margin: 0;
+	padding: 0;
+}
+
+/*grid styles*/
+/*
+.span1,.span2 {margin-right: 2.380952380952%; float: left; padding: 0;}
+.span1 {width: 7.142857142857%;}
+.span2 {width: 16.666666666667%;}
+.last {margin-right: 0;}
+.padding {padding: 2.380952380952%; width:100%}
+.small {display:none;}
+*/
+
+.container {
+	width: 92%;
+	margin-left: 4%;
+	margin-right: 4%;
+}
+
+.span1,.span2,.span3,.span4,.span5,.span6,.span7,.span8,.span9,.span10,.span11 { margin-right: 2.083333333333%; float: left; padding: 0; position: relative; } /* Gutters */
+
+/* Column widths */
+.span1, .span1 .padding { width: 6.25%; } 
+.span2 { width: 14.583333333333%; }
+.span3 { width: 22.916666666667%; }
+.span4 { width: 31.25%; }
+.span5 { width: 39.583333333333%; }
+.span6 { width: 47.916666666667%; }
+.span7 { width: 56.25%; }
+.span8 { width: 64.583333333333%; }
+.span9 { width: 72.916666666667%; }
+.span10 { width: 81.25%; }
+.span11 { width: 89.583333333333%; }
+.span12 { width: 97.916666666667%; }
+
+/* Column padding */
+.span12 .padding { padding: 2.083333333333%; }
+.span11 .padding { padding: 2.325581395349%; }
+.span10 .padding { padding: 2.564102564103%; }
+.span9  .padding { padding: 2.857142857143%; }
+.span8  .padding { padding: 3.225806451613%; }
+.span7  .padding { padding: 3.703703703704%; }
+.span6  .padding { padding: 4.347826086957%; }
+.span5  .padding { padding: 5.263157894737%; }
+.span4  .padding { padding: 6.666666666667%; }
+.span3  .padding { padding: 9.090909090909%; }
+.span2  .padding { padding: 14.285714285714%; }
+.span1  .padding { padding: 33.333333333333%; }
+
+.row { clear: left; overflow: auto; margin: 2.083333333333% 0; }
+.last,.span12 { margin-right: 0; }
+.padding { padding: 7.142857142857%; width: 85.714285714286%; }
+
+header {
+	width: 100%;
+	border-bottom: 1px solid rgba(255,255,255,.25);
+	margin: 0;
+	padding: 0;
+}
+hgroup, .container, footer {
+	width: 93.75%;
+	margin: 1.95312520% auto;
+	overflow: auto;
+}
+.container {
+	padding-top: 3.90625%;
+}
+h1 {
+	color: #893283;
+	font-weight: normal;
+	font-size: 2.85em;
+	margin-bottom: 0;
+}
+h1,h2,h3,h4,h5,h6,.explainer {
+   font-family: "HelveticaNeue-Light", "Helvetica Neue Light", "Helvetica Neue", Helvetica, Arial, "Lucida Grande", sans-serif; 
+}
+a {
+	color: #fe9566;
+	font-weight: bold;
+}
+a:hover {
+	color: #ec555e;
+}
+a:visited {
+	color:black;
+}
+article {
+	overflow: auto;
+	background: gray;
+	border-bottom: 1px solid rgba(255,255,255,.5);
+}
+article section {
+	width: 29.78515625%;
+	margin: 0 1.953125% 0 0;
+	float:left;
+}
+article section.explainer {
+	width: 26.3671875%;
+	margin-right: 0;
+	background: rgba(81,16,46,.25);
+	padding: 0 1.953125% 1.953125% 1.953125%;
+}
+article img {
+	float: left;
+	margin: 0 1.953125% .9765625% 0;
+}
+ul {
+	padding: .9765625%;
+}
+ul li {
+	font-size: .85em;
+}
+ul li strong {
+	color: #ff745f;
+}
+blockquote em {
+	font-size: .75em; 
+	color: #ccc;
+}
+aside {
+	clear: both;
+	margin: 5.859375% 0 0 0;
+	padding-top: 0.05859375
+	border-top: 1px white dotted;
+}
+aside h3 {
+	margin-top: 0;
+}
+h2 {
+	font-size: 1.5em;
+	font-weight: normal;
+	color: #a62a42;
+}
+footer {
+	margin: 2.9296875% auto 11.71875% auto;
+	text-align: center;
+}
+footer h5 {
+	font-weight: normal;
+	font-size: 1.0125em;
+}
+
+@media all and (max-width: 768px) {
+	.span1,.span2,.span3,.span4,.span5,.span6,.span7,.span8,.span9,.span10,.span11 { width: 100%; float: none; margin-bottom: 2.083333333333%; } /* Turns off float */
+	.mobile { display: none; }
+}
+
+@media all and (max-width: 768px) {
+	body {
+		font-family: Verdana, sans-serif;
+	}	
+	#main{
+		width:100%;
+	}
+	body {
+		background:#FFAF31;
+	}
+	article{
+		background:white;
+}
+
+@media all and (max-width: 480px) {
+	body {
+		font-family: Times, serif;
+		font-size: .75em;
+	}
+}
+
+@media all and (max-width: 500px) {
+	body {
+		background:#FFAF31;
+	}
+	article{
+		background:white;
+}
+
+

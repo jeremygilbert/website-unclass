@@ -1,0 +1,102 @@
+body {
+	font-family: Georgia,'Times News Roman',Times,serif;
+	font-size: 14pt;
+	font-weight: 100;
+	line-height: 1.5em;
+	color: #cccccc;
+	margin: 0 auto;
+	background: #999 url('http://www.medill.us/13SP-Unclass/workshops/css-position1/postwork/skyline.png') repeat-x bottom center;
+}
+
+
+div.first {
+	clear: left;
+	padding: 25px;
+	}
+		
+div.second, div.third, div.fourth {
+	width: 310px;
+	height: 600px;
+	padding: 50px 30px 10px 30px;
+	border-top: 1px #b2b2b2 solid;
+	float: left;
+	background: #808080;
+	}
+
+
+div.main {
+	background-color: #74646b;
+	width: 310px;
+	height: 590px;
+	position: absolute;
+	margin-bottom: 0px;
+		}
+	
+div.fifth {
+	clear: left;
+	width: 1050px;
+	height: 300px;
+	padding: 50px 30px 0px 30px;
+	border-top: 1px #ffffff dotted;
+	background: #808080;
+	margin: 0px;	
+		}
+		
+div.sixth {
+	clear: left;
+	border-top: 1px #b2b2b2 solid;
+	padding: 0px;
+	width: 990px;
+	height: 200px;
+	}		
+
+h1 {
+	color: #893283;
+	font-weight: 300;
+	letter-spacing: 0em;
+	font-size: 40pt;
+}
+
+h1,h2,h3,h4,h5,h6 {
+	font-family: 'Helvetica Neue',Helvetica,Verdana,sans-serif;
+}
+
+h4 {
+	font-size: 14pt;
+	line-height: 0.25em;
+	}
+a {
+	color: #fe9566;
+	font-weight: bold;
+}
+
+ul li {
+	font-family: 'Helvetica Neue', Helvetica, Verdana, sans-serif;
+	font-size: 12pt;
+	font-weight: lighter;
+	letter-spacing: .07em;
+}
+
+ul li strong {
+	color: #ff745e;
+}
+
+blockquote em {
+	font-size: 12pt;
+	color: #ccc;
+}
+
+h2.explainer {
+	font-size: 24pt;
+	font-weight: 300;
+	color: #a6294e;
+}
+
+h5 {
+	font-size: 14pt;
+	text-align: center;
+	}
+
+h5 span {
+	font-weight: 300;
+	}

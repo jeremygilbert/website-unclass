@@ -1,0 +1,15 @@
+body {background: #555 url("http://www.medill.us/13SP-Unclass/workshops/css-style2/postwork/skyline.png") repeat-x bottom; 
+font-family: serif;
+color: #bbb;}
+
+h1 {color: orange; font-family: Arial;}
+
+h2 {color:red; font-family: Arial;}
+
+ul li {background-color: yellow;}
+
+ul li strong {color: blue;}
+
+a {color: yellow;}
+
+#quote {color: white; font-family:Arial;}

@@ -1,0 +1,77 @@
+body {
+	font-family: Georgia,'Times News Roman',Times,serif;
+	font-size: 14pt;
+	line-height: 1.5em;
+	color: #ccc;
+	background: #999 url('skyline.png') repeat-x bottom center;
+}
+div.hgroup {
+	margin-top: 55px;
+	margin-left: 25px;
+}
+header {
+	height: 125px;
+}
+a {
+	color: #fe9566;
+	font-weight: bold;
+}
+h1 {
+	color: purple;
+	font-weight: 300;
+	font-size: 53px;
+	font-family: Helvetica;
+}
+div.article {
+	background: gray;
+	margin-left: -10px;
+}
+section {
+	display: inline-block;
+	padding: 60px 0px 100px 35px;
+	width: 310px;
+	vertical-align: top;
+	border-bottom: 1px dotted white;
+}
+h1,h2,h3,h4,h5,h6 {
+	font-family: 'Helvetica Neue',Helvetica,Verdana,sans-serif;
+}
+h4 {
+	margin-top: -13px;
+	font-size: 19px;
+}
+h2 {
+	margin-left: -25px;
+	margin-bottom: 10px;
+}
+a:hover {
+	color: orange;
+}
+ul li {
+	font-size: 12pt;
+	font-family: sans-serif;
+	margin-left: -35px;
+}
+ul li strong {
+	color: #f2745f;
+}
+div.aside {
+	width: 950px;
+	height: 300px;
+	margin: 70px 10px 50px 30px;
+}
+blockquote em {
+	font-size: 12pt;
+	color: #ccc;
+}
+h2.explainer {
+	font-size: 24pt;
+	font-weight: normal;
+	color: red;
+}
+footer {
+	height: 180px;
+	font-size: 20px;
+	font-family: sans-serif;
+	text-align: center;
+}

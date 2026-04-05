@@ -1,0 +1,51 @@
+body {
+	background: gray;
+
+}
+
+div.first, div.fifth {
+	width: 600px;
+	padding: 25px;
+	clear: left;
+	margin-left: 10px;
+}
+div.first {
+	background: red;
+	border: orange 4px dotted;
+	height: 300px;
+
+}
+div.second, div.third, div.fourth {
+	width: 200px;
+	height: 200px;
+	padding: 5px;
+	border: yellow solid 2px;
+	float: left;
+	margin: 20px 16px 20px 0;
+}
+
+#wrapper {
+	margin-right: auto;
+	margin-left: auto;
+	width: 680px;
+	height: 770px;
+	position: relative;
+	background-color: white;
+	padding: 20px;
+}
+}
+div.second {
+	background: purple;
+}
+div.third {
+	background: green;
+}
+div.fourth {
+	background: blue;
+	margin-right: 0px;
+}
+div.fifth {
+	background: yellow;
+	border: red 2px double;
+	height: 100px;
+}

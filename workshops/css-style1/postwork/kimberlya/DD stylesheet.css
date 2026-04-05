@@ -1,0 +1,22 @@
+* {
+	color: gray;
+}
+h1 {
+	font-family: cursive;
+	color: orange;
+}
+a:link {
+	color: yellow;
+	text-decoration: underline;
+}
+h2 {
+	color: red;
+}
+span {
+	color: blue;
+	font-weight: bold;
+}
+#name {
+	font-family: cursive;
+	color: #D3D3D3;
+}

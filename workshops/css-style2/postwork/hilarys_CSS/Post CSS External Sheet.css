@@ -1,0 +1,46 @@
+body {
+	color:#ccc;
+	font-family: serif;
+	font-size: 20pt;
+	line-height: 1.5em;
+	background: #999 url('http://www.medill.us/13SP-Unclass/workshops/css-style2/postwork/skyline.png') repeat-x bottom;
+	}
+
+h1, h2, h3, h4, footer {
+	font-family: sans-serif;
+	}
+	
+h1 {
+	color:orange;
+	font-weight:300;
+	font-style: italic;
+	}
+
+h2 {
+	color:red;
+	font-weight: 300;
+	}
+
+ul {
+	font-size: 18pt;
+	background: #ffff66;
+	}
+
+a {color:#ffff66;
+	}
+
+a:visited {color:purple;
+	}
+
+a:hover{color:green;
+	}
+
+footer {
+	font-size: 16pt;
+}
+
+
+
+ 
+ 
+ 

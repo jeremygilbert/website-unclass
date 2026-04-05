@@ -1,0 +1,66 @@
+h2 {
+	color:red;
+	font-family: sans-serif;
+	}
+h3 {
+	font-family: sans-serif;
+	color:#C0C0C0
+	}
+	
+a {
+	color:yellow;
+	}
+
+#title {
+		color:#FFA500;
+		font-family:sans-serif;
+		}
+		
+#header {
+			color:#C0C0C0;
+			font-size: 18pt;
+			font-family: sans-serif;
+		}
+#one {
+		color:blue;
+		}
+#two {
+		color:blue;
+		}
+#critic {
+		color:#C0C0C0;
+		}
+body 	{
+		background-color:#808080;
+		}
+body	{background-image: ('http://www.medill.us/13SP-Unclass/workshops/css-style2/postwork/skyline.png');
+		background-repeat: repeat-x;
+		}
+
+	
+.char {
+		background-color:#FFFF00;
+		}
+p {
+	color:#C0C0C0;
+	}
+#credit {
+					font-family:sans-serif;
+					}
+div {
+	display: block;
+	}
+	
+.right {
+	float: right;
+    width: 50%
+	}
+
+.left {
+	float: left;
+    width: 50%
+	}
+.bottom {
+    float: left;
+}
+

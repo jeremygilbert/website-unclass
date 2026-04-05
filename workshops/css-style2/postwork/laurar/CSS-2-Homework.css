@@ -1,0 +1,58 @@
+body {
+	font-family: Georgia;
+	font-size: 18pt;
+	color: lightgray;
+	line-height: 1.5em;
+	background-color: #999999;
+	background-image: url('skyline.png');
+	background-repeat: repeat-x;
+	background-position: left bottom;
+}
+h1 {
+	font-family: Arial;
+	letter-spacing: -2px;
+	color: orange;
+	font-weight: normal;
+	font-style: italic;
+}
+
+h4 {
+	font-family: Arial;
+	}
+a {
+	color: #FFFF55;
+	font-weight: bold;
+}
+
+ul { 
+	background-color: #FFFF55;
+	}
+
+ul li {
+	font-size: 14pt;
+}
+ul li strong {
+	color: blue;
+}
+
+h3, h5 {
+	font-family: Arial;
+	}
+
+
+blockquote em {
+	font-size: 14pt;
+	color: #ccc;
+}
+h2.explainer {
+	font-family: Arial;
+	font-size: 24pt;
+	font-weight: normal;
+	color: red;
+}
+
+			
+			
+
+
+

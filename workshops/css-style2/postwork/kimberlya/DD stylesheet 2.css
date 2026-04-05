@@ -1,0 +1,38 @@
+body {
+	color: #B8B8B8;
+	line-height: 1.5em;
+	background-color: #888888;
+	background-image: url(skyline.png);
+	background-repeat: repeat-x;
+	background-position: bottom;
+}
+h1, h2, h3, h4, h5 {
+	font-family: Arial, Verdana, sans-serif;
+}
+h1 {
+	color: orange;
+	letter-spacing: -1pt;
+	font-weight: 100;
+	font-style: italic;
+}
+a:link {
+	color: yellow;
+	text-decoration: underline;
+	font-weight: bold;
+}
+h2 {
+	color: red;
+	font-weight: 200;
+}
+ul {
+	background-color: yellow;
+}
+span {
+	color: blue;
+	font-weight: bold;
+}
+#name {
+	font-style: italic;
+	color: #D3D3D3;
+	font-weight: 100;
+}

@@ -1,0 +1,30 @@
+body {background: #BBB url("http://www.medill.us/13SP-Unclass/workshops/css-style2/postwork/skyline.png") repeat-x bottom; 
+font-family: serif;
+color: #DDD;}
+
+h1 {color: purple; font-family: Arial;}
+
+h2 {color:red; font-family: Arial;}
+
+a {color: orange;}
+
+#quote {color: white; font-family:Arial;}
+
+#graybox {background-color: #888;}
+
+#Intro {width: 300px; 
+	height: 400px;
+	margin: 5px; 
+	float: left;
+	position:absolute;}
+	
+#Premise {width: 300px;
+	height: 400px;
+	margin-left: 300px;
+	float: left;}
+
+#purplebox {background-color: purple; 
+			width: 300px; height: 400px; margin: 5px;
+			float: right;}
+
+#Critics {width: 900px; height: 200px; clear: both;}

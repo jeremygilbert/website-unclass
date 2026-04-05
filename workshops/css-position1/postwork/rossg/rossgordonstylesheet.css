@@ -1,0 +1,90 @@
+body {
+	font-size:14pt;
+	color:#E8E8E8;
+	background-color:#909090;
+	background-image:url(http://www.medill.us/13SP-Unclass/workshops/css-style2/postwork/skyline.png);
+	background-repeat:repeat-x;
+	background-position:bottom;
+}
+p {
+	line-height:1.5em;
+	font-family:Gotham, Arial;
+}
+h1 {
+	color:purple;
+	font-size:40pt;
+	font-style:normal;
+	font-weight:normal;
+	padding:25px 0px 0px 25px;
+}
+h1, h2, h3, h4, h5, h6 {
+	font-family:Rockwell, Didot;
+}
+h5 {
+	font-family:Gotham;
+	font-size:18px;
+}
+h4 {
+	font-size:15pt;
+	font-family:Lucida Grande;
+	margin: -30px 0px 0px 20px;
+	font-weight:bold;
+}
+img {
+	height:180px;
+	width:260px
+}
+h2.feature {
+	color:#99FFFF;
+	font-weight:bold;
+	font-size:24pt;
+}
+a {
+	font-weight:bold;
+	color:#FFFF66;
+}
+blockquote {
+	font-family: Gotham;
+	line-height:1.5em;
+}
+blockquote em {
+	font-size: 13pt;
+}
+ul li {
+	line-height:1.5em;
+	font-family:Gotham, Arial;
+}
+ul li strong {
+	 color:#99CCCC;
+}
+div.content {
+	border:1px solid white;
+	background-color:#606060;
+	margin: 40px 0px 0px 0px;
+	width:1200px
+}
+div.left, div.center, div.right {
+	width:350px;
+	float:left;
+	padding:50px 25px 0px 25px;
+	position:relative;
+}
+div.critics {
+	clear:left;
+	padding:30px 0px 30px 50px;
+}
+div.featurebox {
+	background-color:#996699;
+	padding:0 20px 20px 20px;
+}
+div.columncenter {
+	width:1200px;
+	margin:auto;
+	border-bottom:1px dashed white;
+	overflow:auto;
+}
+div.footer {
+	padding:40px 0 140px 0;
+	text-align:center;
+	width:1200px
+}

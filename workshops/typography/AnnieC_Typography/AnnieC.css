@@ -1,0 +1,61 @@
+body {
+	font-family: 'Sintony', san-serif;
+	letter-spacing: -1px;
+	color: lightgray;
+	line-height: 1.5em;
+	background-color: #989898;
+	background-image: url()
+	}
+
+a {
+	color: yellow;
+	font-weight: bold;
+	}
+
+a:visited {
+	color: purple;
+	font-weight: bold;
+	}
+
+a:hover {
+	color: green;
+	font-weight: bold;
+	}
+
+a:active {
+	color: brown;
+	}	
+	
+h1, h2, h3, h4 {
+	font-family: 'Cutive Mono', serif;
+	font-weight: bold;
+	}
+	
+h1 {
+	color: orange;
+	font-size: 3em;
+	}
+
+h2 {
+	color: red;
+	font-size: 2em;
+	}
+
+h3 {
+	color: green;
+	font-size: 1.5em;
+	}
+
+ul {
+	font-size: .8em;
+	line-height: 2em;
+	letter-spacing: 1.5px;
+	}	
+
+.character {
+	color: blue;
+	font-weight: bold;
+	font-family: 'Cutive Mono', serif;
+	font-size: 1.5em;
+	letter-spacing: -.5px;
+	}

@@ -1,0 +1,39 @@
+body {
+	color: gray;
+}
+
+h1 {
+	color: orange;
+}
+
+img {
+	height: 150px;
+	width: 180px;
+}
+
+.yellow {
+	color: yellow;
+	font-weight: normal;
+}
+
+h2 {
+	color: red;
+}
+
+.blue {
+	color: blue;
+}
+
+li {
+	font-size: 12px;
+}
+
+#attrib {
+	font-size: 12px;
+	opacity: 0.5;
+}
+
+#footer {
+	font-size: 12px;
+	font-weight: bold;
+}

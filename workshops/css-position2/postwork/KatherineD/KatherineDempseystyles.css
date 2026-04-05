@@ -1,0 +1,102 @@
+body {
+	font-family:'Roboto Condensed', sans-serif;
+	line-height:1.5em;
+	color: black;
+	font-size:16px;
+	font-weight: 300;
+	line-height: 1.4em;
+	background:gray url(skyline.png);
+	background-repeat: repeat-x;
+	background-position: bottom;
+	}
+.container {
+	width:1020px;
+	background-color:gray;
+	margin:40px auto;
+	background-color:transparent;
+	}
+.DarkwingDuck {
+	height:60px;
+	}
+img {
+	width: 275px;
+	border: 1px solid black;
+	}
+/*#box {
+	width:300px;
+	height:auto;
+	float:left;
+	margin:0px 32px 0px 0px;
+	border:blue 1px dashed;
+	}*/
+.first {
+	width:300px;
+	min-height:600px;
+	float:left;
+	margin:0 8px 8px;
+	padding:10px 10px 0 10px;
+	}
+.third {
+	width:300px;
+	min-height:600px;
+	float:left;
+	margin:0 8px 8px;
+	padding:10px 10px 0 10px;
+	background-color:#ffccff;
+	}
+.second {
+	clear:left;
+	border-top:solid blue 1px;
+	clear:left;
+	}
+h1, h2, h3, h4 {
+	font-family:'Buenard', serif;
+	color: blue;
+	font-weight:700;
+	}
+h1 {
+	font-size:45px;
+	}
+/*.box {
+	font-size:28pt;
+	line-height:1.5em;
+	}*/
+h2 {
+	font-size:30px;
+	}
+h3 {
+	font-size:30px;
+	}
+ul {
+	background-color:#ffccff;
+	}
+li strong {
+	color:blue;
+	font-family:'Roboto Condensed', sans-serif;
+	font-weight:700;
+	}
+.second {
+	font-size:14px;
+	line-height:1.5em;
+	}
+.duck {
+	height:200px;
+	width:auto;
+	margin:10px;
+	}
+.fourth {
+	background-color:transparent;
+	}
+a:link {
+	color: #ff7300;
+	} 
+a:active {
+	color:purple;
+	}
+a:hover {
+	color:green;
+	}
+
+
+
+

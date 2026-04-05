@@ -1,0 +1,66 @@
+body {
+	font-family:'Roboto Condensed', sans-serif;
+	line-height:1.5em;
+	color: black;
+	font-size:16pt;
+	font-weight: 300;
+	line-height: 1.4em;
+	background:#99ccff url(skyline.png);
+	background-repeat: repeat-x;
+	background-position: bottom;
+	}
+img {
+	height: 300px;
+	width: 400px;
+	border: 1px solid black;
+	}
+h1, h2, h3, h4 {
+	font-family:'Buenard', serif;
+	color:blue;
+	font-weight:700;
+	}
+h1 {
+	font-size:50pt;
+	}
+#first {
+	font-size:24pt;
+	line-height:1.5em;
+	}
+h2 {
+	font-size:40pt;
+	}
+#second {
+	font-size:20pt;
+	line-height:1.5em;
+	}
+div h3 {
+	font-size:40pt;
+	}
+h3 {
+	font-size:30pt;
+	}
+h4 {
+	font-size:30pt;
+	}
+a:link {
+	color: #ff7300;
+	} 
+a:active {
+	color:purple;
+	}
+a:hover {
+	color:green;
+	}
+ul {
+	background-color:#ff9966;
+	}
+li strong {
+	color:blue;
+	font-family:'Roboto Condensed', sans-serif;
+	font-weight:700;
+	}
+blockquote p strong {
+	color: #ff6600;
+	}
+
+

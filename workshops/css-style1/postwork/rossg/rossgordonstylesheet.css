@@ -1,0 +1,54 @@
+h1 {
+	color:orange;
+	font-style:italic;
+	font-family:Cambria
+}
+
+h4 {
+	color:#808080;
+	font-style:bold
+}
+
+img {
+	height:120px;
+	width:160px
+}
+
+p {
+	color:#808080
+}
+
+ul {
+	color:#808080
+}
+
+blockquote {
+	color:#808080
+}
+
+h2 {
+	color:red;
+}
+
+
+h3 {
+	color:#808080
+}
+
+h5 {
+	color:#808080
+}
+
+a {
+	text-decoration:none;
+	color:yellow
+}
+
+em {
+	color:#C0C0C0;
+	font-size:12px
+}
+
+strong {
+	color:blue
+}

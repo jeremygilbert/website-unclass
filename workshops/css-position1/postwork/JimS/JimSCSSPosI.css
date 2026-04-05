@@ -1,0 +1,82 @@
+body {
+	font-family: Georgia,'Times News Roman',Times,serif;
+	font-size: 18pt;
+	line-height: 1.5em;
+	color: #ccc;
+	background: #999 url('skyline.png') repeat-x bottom center;
+}
+h1 {
+	color: purple;
+	font-weight: normal;
+	letter-spacing: -.05em;
+	font-size: 3em;
+	font-family: Geneva;
+}
+h1,h2,h3,h4,h5,h6 {
+	font-family: 'Helvetica Neue',Helvetica,Verdana,sans-serif;
+}
+a {
+	color: rgb(255,99,71);
+	font-weight: bold;
+}
+a:hover {
+	color: orange;
+}
+a:visited {
+	color:black;
+}
+ul li {
+	font-size: 14pt;
+}
+ul li strong {
+	color: rgb(255,99,71);
+}
+blockquote em {
+	font-size: 14pt;
+	color: #ccc;
+}
+h2.explainer {
+	font-size: 24pt;
+	font-weight: normal;
+	color: #8b0000;
+}
+#opening {
+	margin: 25px;
+	line-height:-.5em;
+	border:solid rgb(150,150,150) bottom 2px;
+	margin-bottom:50px;
+	}
+#darkwing {
+	margin-bottom:-10px;
+	}
+#terror {
+	position:relative;
+	margin-top:-10px;
+	}
+#pic {
+	margin-left:25px;
+	}
+#list {
+	background-color: rgba(220,20,60,.3);
+}
+#characters {
+	margin-left:25px;
+	float:middle;
+	}
+div#pic, div#premise, div#list {
+	width:350px;
+	float:left;
+	padding:50px,10px;
+	position:relative;
+	}
+#critics {
+	clear:both;
+	position:relative;
+	}
+.big, #critics{
+	border-bottom:1px solid lightgray;
+	background-color:#606060;
+	width:1200px;
+	margin: 40px, 0px, 0px, 0px;
+	}
+	
